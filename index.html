@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PI - Castro Jimenez</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header>
+    <div class="logo-box">
+      <img src="logo-unein.png" alt="Logo de la institución">
+      <h1>PI - Castro Jimenez</h1>
+    </div>
+
+    <nav>
+      <a href="#inicio">Inicio</a>
+      <a href="#conexion">Física + Química</a>
+      <a href="#fuentes">Fuentes</a>
+      <a href="#concepto">Concepto</a>
+      <a href="#reflexion">Reflexión</a>
+      <a href="contenido.html">Contenido</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="inicio" class="hero">
+      <h2>El impacto de la concentración de cloruro de sodio (sal de mesa) en la conductividad eléctrica de una solución acuosa.
+
+</h2>
+
+      <p>
+        Esta página principal presenta el tema elegido y conecta con una segunda página
+        llamada contenido.html, donde se amplía la información investigada.
+      </p>
+
+      <div class="question">
+        <strong>Pregunta guía:</strong>
+        ¿De qué manera influye la cantidad de sal disuelta en agua en su capacidad para conducir una corriente eléctrica?
+      </div>
+
+      <button onclick="irAContenido()">Ir a la página de contenido</button>
+    </section>
+
+    <section id="conexion">
+      <h2>Conexión entre Física y Química</h2>
+
+      <div class="grid">
+        <div class="card">
+          <h3>Idea de Física</h3>
+          <p>
+            La conductividad eléctrica es la propiedad que define 
+            qué tan fácil pasa la corriente por un material. 
+            Depende un montón de que existan cargas libres moviéndose, 
+           y se relaciona directo a la ley de Ohm.
+
+
+      
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>Idea de Química</h3>
+          <p>
+            Cuando la sal (NaCl) se disuelve en el agua, se rompen en iones 
+            de sodio (Na) y cloruro (Cl). Estos quedan flotando libres y 
+            son los que básicamente actúan como ‘’carritos’’ para transportar la carga eléctrica.
+
+
+           
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>Conexión entre ambas materias</h3>
+          <p>
+            Química explica cómo la disolución de la sal crea los iones, y 
+            Física se encarga de explicar cómo el movimiento de esos mismos 
+            iones genera una corriente que podemos medir cuando aplicamos un voltaje.
+          </p>
+        </div>
+      </div>
+
+      <div class="science-image">
+        <h3>Imagen explicativa del fenómeno</h3>
+        <img src="proceso.png" class="image-20" alt="Imagen relacionada con el tema seleccionado">
+      </div>
+    </section>
+
+    <section id="fuentes">
+      <h2>Fuentes consultadas</h2>
+
+      <p>
+        Las fuentes deben ser académicas, educativas o institucionales.
+        No se debe escribir únicamente “Google” o “internet”.
+      </p>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Tema</th>
+            <th>Autor o institución</th>
+            <th>Fecha</th>
+            <th>Link académico</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          <tr>
+            <td>Fuente 1 relacionada con mi tema</td>
+            <td>Orozco Lab </td>
+            <td>24 de mayo del 2023</td>
+            <td><a href="https://www.orozcolab.com.mx/blog/el-agua-tiene-conductividad-electrica" target="_blank">Ver fuente</a></td>
+            <td><a href="" target="_blank">Ver fuente</a></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="concepto">
+      <h2>Palabra científica obligatoria</h2>
+
+      <div class="keyword">
+        <strong>Electrolito</strong>
+        
+      </div>
+
+      <button onclick="mostrarExplicacion()">Mostrar explicación sencilla</button>
+
+      <div id="extra-info" class="answer">
+        <p>
+          Sustancia que se disocia en iones al disolverse en agua y permite que pase la electricidad. 
+        </p>
+      </div>
+    </section>
+
+    <section id="reflexion">
+      <h2>Decisión personal y dificultad presentada</h2>
+
+      <div class="reflection">
+        <div class="card">
+          <h3>Decisión personal tomada</h3>
+          <p>
+            Decidí escoger este tema porque me llamó la atención que algo tan cotidiano como la sal pueda influir en el paso de la electricidad a través del agua. 
+
+
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>Dificultad o duda surgida</h3>
+          <p>
+            Al principio me costó entender por qué el agua con sal conduce mejor la electricidad que el agua pura y qué función cumplen exactamente los iones en ese proceso.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Proyecto Interdisciplinario de Programación, Física y Química | 2do BGU</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

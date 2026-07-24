@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contenido - Castro Jimenez</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header>
+    <div class="logo-box">
+      <img src="logo-unein.png" alt="Logo de la institución">
+      <h1>Contenido del tema</h1>
+    </div>
+
+    <nav>
+      <a href="index.html">Inicio</a>
+      <a href="#investigacion">Investigación</a>
+      <a href="#preguntas">Preguntas</a>
+      <a href="#fuentes-contenido">Fuentes</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h2>El impacto de la concentración de cloruro de sodio (sal de mesa) en la conductividad eléctrica de una solución acuosa.</h2>
+      <p>
+        En esta segunda página se amplía la información del tema seleccionado mediante
+        investigación, respuestas y una interacción básica con JavaScript.
+      </p>
+      <button onclick="volverInicio()">Volver a la página principal</button>
+    </section>
+
+    <section id="investigacion">
+      <h2>Investigación del tema</h2>
+      <p>
+        Conductividad en Agua con Sal (NaCl)
+       El paso de electricidad en agua salada une la química y la física en un fenómeno sencillo pero fascinante: 
+      
+       Química (Disociación): Al disolver sal (NaCl) en agua, esta se separa en iones con carga eléctrica (sodio Na y cloruro Cl). Al actuar como un electrolito, estas partículas quedan libres y listas para transportar energía. 
+      
+       Física (Conductividad): La física analiza cómo se mueven estos iones cuando aplicamos un voltaje. A mayor cantidad de iones, menor es la resistencia del medio, facilitando el paso de la corriente bajo la Ley de Ohm (V = I x R). 
+      
+       La Conexión: En resumen, la química "fabrica" los vehículos cargados (iones) y la física explica cómo viajan para generar la corriente eléctrica que podemos medir. 
+      En conclusión, este fenómeno no se puede entender por separado. La química es la encargada de explicar el origen, es decir, cómo la disolución de la sal aporta los iones necesarios. Por su parte, la física se encarga del efecto, explicando 
+      </p>
+
+      <div class="science-image">
+        <h3>Imagen del tema</h3>
+        <img src="proceso.png" class="image-20" alt="Imagen relacionada con el tema seleccionado">
+        <p><strong>Punto adicional:</strong> esta imagen está centrada y configurada al 20% del ancho.</p>
+      </div>
+    </section>
+
+    <section id="preguntas">
+      <h2>Preguntas generales del contenido</h2>
+
+      <div class="grid">
+        <div class="card">
+          <h3>Pregunta 1</h3>
+          <p><strong>¿Qué es el tema seleccionado y cuáles son sus características principales?</strong></p>
+          <button onclick="mostrarRespuesta('respuesta1')">Mostrar respuesta</button>
+          <div id="respuesta1" class="answer">
+           Este tema consiste en el estudio de cómo la adición de sal común (cloruro de sodio) en el agua altera las propiedades del líquido para permitir el flujo de una corriente eléctrica
+           Disociación Electrolítica Completa (Electrolito Fuerte): El cloruro de sodio es un electrolito fuerte. Esto significa que, al disolverse en agua, casi el 100% de sus moléculas se separan de manera inmediata en cationes de sodio (Na) y aniones de cloro (Cl). No quedan moléculas neutras flotando, maximizando la disponibilidad de portadores de carga.
+           Dependencia Directa de la Concentración: En rangos moderados, a mayor cantidad de sal disuelta en el agua, la conductividad eléctrica de la solución aumenta. Esto ocurre porque se incrementa la densidad de iones libres ("vehículos") disponibles para transportar la carga por unidad de volumen.
+           Influencia de la Temperatura: La conductividad de una disolución no es estática; aumenta notablemente cuando la temperatura se eleva. El calor reduce la viscosidad del agua y le da mayor energía cinética a los iones, permitiendo que estos se desplacen a mayor velocidad hacia los polos eléctricos opuestos.
+           Efecto de la Solvatación: Al disolverse, los iones Na y Cl no viajan completamente "solos", sino que son rodeados por moléculas de agua debido a fuerzas de atracción electrostática (atracción ion-dipolo). Este "escudo" de agua afecta la velocidad a la que los iones se pueden desplazar a través de la mezcla.
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>Pregunta 2</h3>
+          <p><strong>¿Por qué es importante y en qué situaciones se aplica?</strong></p>
+          <button onclick="mostrarRespuesta('respuesta2')">Mostrar respuesta</button>
+          <div id="respuesta2" class="answer">
+           Su importancia radica en que nos permite medir, controlar y aprovechar el movimiento de cargas eléctricas en medios líquidos. Sin este fenómeno, la vida tal como la conocemos no podría existir, ya que los procesos biológicos más esenciales dependen de la electricidad que generan los iones disueltos.
+           Nuestro sistema nervioso y muscular funciona gracias a los electrolitos (como el sodio y el potasio) disueltos en el agua de nuestras células. Cuando el cerebro envía una orden para mover un músculo, lo hace a través de impulsos eléctricos generados por el movimiento de estos iones a través de las membranas celulares. Por eso, al deshidratarnos o perder sales al hacer ejercicio, sufrimos calambres o fatiga.
+           Las baterías que utilizamos en dispositivos y vehículos dependen de disoluciones de electrolitos en su interior. El flujo de corriente dentro de la batería se produce gracias a la migración de iones entre los electrodos a través de un medio líquido o de gel, aplicando los mismos principios físicos de transporte de carga.
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>Pregunta 3</h3>
+          <p><strong>¿Cómo se relaciona este tema con la Física y la Química?</strong></p>
+          <button onclick="mostrarRespuesta('respuesta3')">Mostrar respuesta</button>
+          <div id="respuesta3" class="answer">
+            La explicación química se enfoca en el origen de las cargas. En su estado natural, el agua pura es una mala conductora porque sus moléculas están fuertemente unidas y no tienen cargas libres. Sin embargo, el cloruro de sodio (NaCl) es un electrolito fuerte. 
+            Cuando la sal se disuelve en el agua, ocurre una reacción química de disociación: las uniones de la sal se rompen, separándose por completo en iones de sodio (Na) iones de cloruro (Cl).
+            La explicación física se enfoca en el efecto y la medición de la energía.La física analiza la conductividad eléctrica, que es la propiedad que define qué tan fácil pasa la corriente por un medio.
+            Al aplicar un voltaje, se genera un campo eléctrico que obliga a los iones positivos a moverse en una dirección y a los negativos en la dirección opuesta.
+            La conexión es perfecta y complementaria: la química fabrica los portadores de carga (iones) mediante la disociación, mientras que la física explica cómo se desplazan esos mismos portadores para generar una corriente eléctrica medible cuando se les aplica un voltaje.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="fuentes-contenido">
+      <h2>Fuentes consultadas para contenido.html</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Tema consultado</th>
+            <th>Autor o institución</th>
+            <th>Fecha</th>
+            <th>Enlace</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Tipos de conductividad:</td>
+            <td>García Osornio, A., Hernández Palacios, V. O., Martínez Cruz, G., & Ramírez Salgado, M. R.</td>
+            <td> 2018</td>
+            <td><a href="https://www.rua.unam.mx/portal/recursos/ficha/79561" target="_blank">Ver fuente</a></td>
+          </tr>
+          <tr>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td><a /a></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer>
+    <p>Proyecto Interdisciplinario de Programación, Física y Química | Página de contenido</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
